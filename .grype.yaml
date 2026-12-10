@@ -1,0 +1,3 @@
+ignore:
+  # Remove once runtime-deps ships libc6 >= 2.43-2ubuntu2.8
+  - vulnerability: CVE-2026-136270

@@ -1,0 +1,2 @@
+# glibc OUTPUT_CHARSET privesc — needs setuid binaries; chiseled image has none. Remove when base ships 2.43-2ubuntu2.8
+CVE-2026-136270 exp:2027-01-09
