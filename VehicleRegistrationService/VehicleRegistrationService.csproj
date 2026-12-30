@@ -21,6 +21,10 @@
     <Description>Vehicle Registration API</Description>
   </PropertyGroup>
 
+  <PropertyGroup>
+    <Features>$(Features);runtime-async=on</Features>
+  </PropertyGroup>
+  
     <PropertyGroup>
         <InvariantGlobalization>true</InvariantGlobalization>
     </PropertyGroup>
@@ -28,7 +32,6 @@
   <PropertyGroup>
     <PublishAot>true</PublishAot>
   </PropertyGroup>
-
 
   <ItemGroup>
         <TrimmerRootAssembly Include="VehicleRegistrationService" />
@@ -78,7 +81,7 @@
   </ItemGroup>
   <ItemGroup>
     <PackageReference Include="Asp.Versioning.Http" Version="10.2.3" />
-    <PackageReference Include="Meziantou.Analyzer" Version="3.0.366">
+    <PackageReference Include="Meziantou.Analyzer" Version="3.0.367">
       <PrivateAssets>all</PrivateAssets>
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
     </PackageReference>
@@ -126,8 +129,8 @@
       <PrivateAssets>all</PrivateAssets>
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
     </PackageReference>
-    <PackageReference Include="ZiggyCreatures.FusionCache" Version="2.10.0" />
-    <PackageReference Include="ZiggyCreatures.FusionCache.OpenTelemetry" Version="2.10.0" />
+    <PackageReference Include="ZiggyCreatures.FusionCache" Version="2.11.0" />
+    <PackageReference Include="ZiggyCreatures.FusionCache.OpenTelemetry" Version="2.11.0" />
   </ItemGroup>
   <Target Name="Husky" BeforeTargets="Restore;CollectPackageReferences" Condition="'$(HUSKY)' != 0">
     <Exec Command="dotnet tool restore" StandardOutputImportance="Low" StandardErrorImportance="High" />
